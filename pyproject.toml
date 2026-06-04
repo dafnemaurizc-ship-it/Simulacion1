@@ -1,0 +1,18 @@
+[project]
+name = "simulacion-prueba"
+version = "0.1.0"
+description = "Simulacion simple de atencion de emergencia."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "greenlet>=3.2.4",
+    "salabim>=25.0.15",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=82"]
+build-backend = "setuptools.build_meta"
